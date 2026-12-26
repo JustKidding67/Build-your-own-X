@@ -1,0 +1,5 @@
+# Normalize line endings across all text files
+* text=auto eol=lf
+
+# Keep Markdown classified as documentation so the Languages bar stays hidden
+*.md linguist-documentation=true
