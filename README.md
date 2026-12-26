@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Build your own X: learn it by building it, from scratch" width="100%">
+  <img src="assets/banner.png" alt="Build your own X: learn it by building it, from scratch" width="100%">
 </p>
 
 # 🛠️ Build-your-own-X
