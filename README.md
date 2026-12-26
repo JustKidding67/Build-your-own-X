@@ -1,29 +1,37 @@
-# Build-your-own-X
+<p align="center">
+  <img src="assets/banner.svg" alt="Build your own X: learn it by building it, from scratch" width="100%">
+</p>
 
-A curated list of free, hands-on tutorials for recreating your favorite technologies from scratch: databases, compilers, operating systems, AI models, and more. Pick a category, pick a language, and learn by building.
+# 🛠️ Build-your-own-X
 
-## Contents
+<p align="center">
+  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
+</p>
 
-- [What qualifies](#what-qualifies)
-- [Entry format](#entry-format)
-- [Categories](#categories)
-- [Tutorials](#tutorials)
-- [Contributing](#contributing)
-- [Acknowledgments](#acknowledgments)
-- [License](#license)
+> 🚀 A curated list of free, hands-on tutorials for recreating your favorite technologies from scratch: 🗄️ databases, ⚙️ compilers, 💻 operating systems, 🤖 AI models, and more. Pick a category, pick a language, and learn by building.
 
-## What qualifies
+## 🧭 Contents
+
+- [✅ What qualifies](#-what-qualifies)
+- [📝 Entry format](#-entry-format)
+- [📚 Categories](#categories)
+- [🎓 Tutorials](#tutorials)
+- [🤝 Contributing](#contributing)
+- [💛 Acknowledgments](#acknowledgments)
+- [📄 License](#license)
+
+## ✅ What qualifies
 
 Every entry must be:
 
-- **Free**: readable or watchable without payment. A free account is acceptable and must be flagged.
-- **Hands-on**: the learner builds a working version of the technology by following along.
-- **From scratch**: the tutorial recreates the core of the technology rather than just using it.
-- **Single-language**: one main programming language per entry.
+- 🆓 **Free**: readable or watchable without payment. A free account is acceptable and must be flagged.
+- 🔨 **Hands-on**: the learner builds a working version of the technology by following along.
+- 🧱 **From scratch**: the tutorial recreates the core of the technology rather than just using it.
+- 🗣️ **Single-language**: one main programming language per entry.
 
-Paywalled-only courses, theory-only articles, and link-only listings of tools are not accepted.
+🚫 Paywalled-only courses, theory-only articles, and link-only listings of tools are not accepted.
 
-## Entry format
+## 📝 Entry format
 
 Each tutorial is one line:
 
@@ -31,15 +39,16 @@ Each tutorial is one line:
 - [Original Title](URL) — **Language** · Format · Level · Length · Updated · Access
 ```
 
-- **Title**: the original title, linked to the tutorial URL.
-- **Language**: the main programming language (maximum one).
-- **Format**: Article, Video, Repo, Book, Course, or Interactive.
-- **Level**: Beginner, Intermediate, or Advanced.
-- **Length**: approximate size, such as 500 lines or 3 hours. `—` if unknown.
-- **Updated**: year published or last updated. `—` if unknown.
-- **Access**: Free, or Free (account) if sign-up is required.
+- 🔗 **Title**: the original title, linked to the tutorial URL.
+- 💬 **Language**: the main programming language (maximum one).
+- 📦 **Format**: Article, Video, Repo, Book, Course, or Interactive.
+- 📶 **Level**: Beginner, Intermediate, or Advanced.
+- 📏 **Length**: approximate size, such as 500 lines or 3 hours. `—` if unknown.
+- 📅 **Updated**: year published or last updated. `—` if unknown.
+- 🔑 **Access**: Free, or Free (account) if sign-up is required.
 
 Submissions also include the author or source (optional) and the date the link was last verified.
+
 
 ## Categories
 
