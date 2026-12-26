@@ -41,9 +41,9 @@ Each tutorial is one line:
 
 Submissions also include the author or source (optional) and the date the link was last verified.
 
-## Categories
+### Categories
 
-**Programming Languages &amp; Tooling**
+**Programming Languages & Tooling**
 
 Programming Language · Compiler · Interpreter · Garbage Collector · Debugger · Assembler / Linker · Parser · WebAssembly
 
@@ -59,15 +59,15 @@ Git · Package Manager · Build System · CI System · Module Bundler · Static 
 
 Web Framework · HTTP Client · WebSocket Server · ORM · Promise / Async Runtime · Front-end Framework / Library · Template Engine · Web Browser · Search Engine · Chat App
 
-**Data &amp; Systems**
+**Data & Systems**
 
 Database · Data Structure · File System · Compression · Cryptography · Serialization · Regex Engine · Memory Allocator · Operating System · Processor · Emulator / Virtual Machine · Terminal Emulator · Window Manager · Blockchain / Cryptocurrency · Spreadsheet
 
-**AI &amp; Machine Learning**
+**AI & Machine Learning**
 
 Large Language Model (LLM) · RAG · AI Agent · Diffusion Model · Neural Network · Recommender System · Visual Recognition System
 
-**Graphics, Games &amp; Media**
+**Graphics, Games & Media**
 
 3D Renderer · Ray Tracer · Rasterizer · Game · Game Engine · Physics Engine · Voxel Engine · Augmented Reality · Video Player / Codec
 
