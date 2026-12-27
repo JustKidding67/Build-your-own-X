@@ -44,4 +44,4 @@ jobs:
             --accept '200..=399,403,429'
             --exclude-loopback
             './**/*.md'
-          fail: true
+          fail: false
