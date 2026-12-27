@@ -1,47 +1,57 @@
-name: Check Links
+name: Fix Dead Links
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - '**/*.md'
-      - '.github/workflows/check-links.yml'
-  pull_request:
-    paths:
-      - '**/*.md'
-      - '.github/workflows/check-links.yml'
   schedule:
     - cron: '0 0 * * 1'
   workflow_dispatch:
 
 permissions:
-  contents: read
-
-concurrency:
-  group: check-links-${{ github.ref }}
-  cancel-in-progress: true
+  contents: write
+  pull-requests: write
 
 jobs:
-  link-checker:
-    name: Check Markdown links
+  fix-links:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Check Markdown links
-        uses: lycheeverse/lychee-action@v2
+      - uses: lycheeverse/lychee-action@v2
         with:
           args: >-
-            --verbose
             --no-progress
             --timeout 30
             --max-retries 3
-            --retry-wait-time 10
             --accept '200..=399,403,429'
-            --exclude-loopback
             './**/*.md'
+          format: json
+          output: ${{ runner.temp }}/lychee.json
           fail: false
+
+      - name: Swap in archive copies
+        run: |
+          python3 - <<'EOF'
+          import json, os, pathlib, urllib.parse, urllib.request
+          report = json.load(open(os.environ['RUNNER_TEMP'] + '/lychee.json'))
+          for file, errors in report['error_map'].items():
+              path = pathlib.Path(file)
+              text = path.read_text(encoding='utf-8')
+              for error in errors:
+                  url = error['url']
+                  api = 'https://archive.org/wayback/available?url=' + urllib.parse.quote(url, safe='')
+                  try:
+                      with urllib.request.urlopen(api, timeout=30) as r:
+                          snap = json.load(r)['archived_snapshots']['closest']['url']
+                  except Exception:
+                      print('No archive copy:', url)
+                      continue
+                  text = text.replace(f']({url})', f']({snap})')
+              path.write_text(text, encoding='utf-8')
+          EOF
+
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: fix/dead-links
+          commit-message: Replace dead links with archive copies
+          title: Replace dead links with archive copies
+          body: Automated by the link check. Please open each new link before merging.
