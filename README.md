@@ -10,6 +10,10 @@
 
 > 🚀 A curated list of free, hands-on tutorials for recreating your favorite technologies from scratch: 🗄️ databases, ⚙️ compilers, 💻 operating systems, 🤖 AI models, and more. Pick a category, pick a language, and learn by building.
 
+<p align="center">
+  <a href="https://justkidding67.github.io/Build-your-own-X/"><strong>🌐 Visit the Build-your-own-X landing page</strong></a>
+</p>
+
 ## 🧭 Contents
 
 - [✅ What qualifies](#-what-qualifies)
