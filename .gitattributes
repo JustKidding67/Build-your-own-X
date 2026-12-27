@@ -1,5 +1,15 @@
-# Normalize line endings across all text files
+# Shared by Awesome-X, Build-your-own-X and Free-for-Developers
 * text=auto eol=lf
 
-# Keep Markdown classified as documentation so the Languages bar stays hidden
-*.md linguist-documentation=true
+# Images are binary
+*.png binary
+*.jpg binary
+*.gif binary
+
+# Keep docs and the landing page out of language stats
+*.md linguist-documentation
+*.html linguist-documentation
+
+# Leave repo meta out of release archives
+.gitattributes export-ignore
+.github export-ignore
