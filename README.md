@@ -199,7 +199,7 @@ No entries yet. Submit one!
 
 #### Build your own `Network Stack`
 
-- [Let's code a TCP/IP stack](http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/) — **C** · Article · Advanced · Multi-part series · — · Free
+- [Let's code a TCP/IP stack](https://web.archive.org/web/2020/http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/) — **C** · Article · Advanced · Multi-part series · — · Free
 - [Beej's Guide to Network Programming](http://beej.us/guide/bgnet/) — **C** · Article · — · — · — · Free
 - [How to build a network stack in Ruby](https://medium.com/geckoboard-under-the-hood/how-to-build-a-network-stack-in-ruby-f73aeb1b661b) — **Ruby** · Article · — · — · — · Free
 
@@ -213,7 +213,7 @@ No entries yet. Submit one!
 - [A Simple Web Server](http://aosabook.org/en/500L/a-simple-web-server.html) — **Python** · Book · — · — · — · Free
 - [Let's Build A Web Server.](https://ruslanspivak.com/lsbaws-part1/) — **Python** · Article · — · — · — · Free
 - [Web application from scratch](https://defn.io/2018/02/25/web-app-from-scratch-01/) — **Python** · Article · — · — · — · Free
-- [Building a basic HTTP Server from scratch in Python](http://joaoventura.net/blog/2017/python-webserver/) — **Python** · Article · — · — · — · Free
+- [Building a basic HTTP Server from scratch in Python](https://web.archive.org/web/2020/http://joaoventura.net/blog/2017/python-webserver/) — **Python** · Article · — · — · — · Free
 
 ### Developer Tools
 
@@ -227,7 +227,7 @@ No entries yet. Submit one!
 - [Build And Learn Git With PHP](https://omar-ahmed-elshiekh.github.io/git-php-doc-website/) — **PHP** · Article · — · — · — · Free
 - [Just enough of a Git client to create a repo, commit, and push itself to GitHub](https://benhoyt.com/writings/pygit/) — **Python** · Article · — · — · — · Free
 - [Rebuilding Git in Ruby](https://robots.thoughtbot.com/rebuilding-git-in-ruby) — **Ruby** · Article · — · — · — · Free
-- [Build your own Git plugin with python](https://joshburns-xyz.vercel.app/posts/build-your-own-git-plugin) — **Python** · Article · — · — · — · Free
+- [Build your own Git plugin with python](https://web.archive.org/web/2023/https://joshburns-xyz.vercel.app/posts/build-your-own-git-plugin) — **Python** · Article · — · — · — · Free
 
 #### Build your own `Package Manager`
 
@@ -282,7 +282,7 @@ No entries yet. Submit one!
 - [Build Your Own Shell](https://github.com/tokenrove/build-your-own-shell) — **C** · Repo · — · — · — · Free
 - [Write a shell in C](https://danishpraka.sh/posts/write-a-shell/) — **C** · Article · — · — · — · Free
 - [Building a Cross-Platform Shell in C++](https://medium.com/@wasif.bscs24seecs/building-a-cross-platform-shell-in-c-what-fork-does-that-spawnvp-cant-02913b59d9c7) — **C++** · Article · — · — · — · Free
-- [Writing a simple shell in Go](https://sj14.gitlab.io/post/2018-07-01-go-unix-shell/) — **Go** · Article · — · — · — · Free
+- [Writing a simple shell in Go](https://web.archive.org/web/2020/https://sj14.gitlab.io/post/2018-07-01-go-unix-shell/) — **Go** · Article · — · — · — · Free
 - [Build Your Own Shell using Rust](https://www.joshmcguigan.com/blog/build-your-own-shell-rust/) — **Rust** · Article · — · — · — · Free
 
 #### Build your own `Text Editor`
@@ -297,7 +297,7 @@ No entries yet. Submit one!
 #### Build your own `Bot`
 
 - [Roll your own IRC bot](https://wiki.haskell.org/Roll_your_own_IRC_bot) — **Haskell** · Article · — · — · — · Free
-- [Creating a Simple Facebook Messenger AI Bot with API.ai in Node.js](https://tutorials.botsfloor.com/creating-a-simple-facebook-messenger-ai-bot-with-api-ai-in-node-js-50ae2fa5c80d) — **JavaScript** · Article · — · — · — · Free
+- [Creating a Simple Facebook Messenger AI Bot with API.ai in Node.js](https://web.archive.org/web/2020/https://tutorials.botsfloor.com/creating-a-simple-facebook-messenger-ai-bot-with-api-ai-in-node-js-50ae2fa5c80d) — **JavaScript** · Article · — · — · — · Free
 - [How to make a responsive telegram bot](https://www.sohamkamani.com/blog/2016/09/21/making-a-telegram-bot/) — **JavaScript** · Article · — · — · — · Free
 - [Create a Discord bot](https://discordjs.guide/) — **JavaScript** · Course · — · — · — · Free
 - [gifbot - Building a GitHub App](https://blog.scottlogic.com/2017/05/22/gifbot-github-integration.html) — **JavaScript** · Article · — · — · — · Free
@@ -491,9 +491,9 @@ No entries yet. Submit one!
 - [Virtual machine in C](http://web.archive.org/web/20200121100942/https://blog.felixangell.com/virtual-machine-in-c/) — **C** · Article · — · — · — · Free
 - [Writing a Game Boy emulator, Cinoop](https://cturt.github.io/cinoop.html) — **C** · Article · — · — · — · Free
 - [How to write an emulator (CHIP-8 interpreter)](https://multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/) — **C++** · Article · — · — · — · Free
-- [Emulation tutorial (CHIP-8 interpreter)](http://www.codeslinger.co.uk/pages/projects/chip8.html) — **C++** · Article · — · — · — · Free
-- [Emulation tutorial (GameBoy emulator)](http://www.codeslinger.co.uk/pages/projects/gameboy.html) — **C++** · Article · — · — · — · Free
-- [Emulation tutorial (Master System emulator)](http://www.codeslinger.co.uk/pages/projects/mastersystem/memory.html) — **C++** · Article · — · — · — · Free
+- [Emulation tutorial (CHIP-8 interpreter)](https://web.archive.org/web/2020/http://www.codeslinger.co.uk/pages/projects/chip8.html) — **C++** · Article · — · — · — · Free
+- [Emulation tutorial (GameBoy emulator)](https://web.archive.org/web/2020/http://www.codeslinger.co.uk/pages/projects/gameboy.html) — **C++** · Article · — · — · — · Free
+- [Emulation tutorial (Master System emulator)](https://web.archive.org/web/2020/http://www.codeslinger.co.uk/pages/projects/mastersystem/memory.html) — **C++** · Article · — · — · — · Free
 - [NES Emulator From Scratch](https://www.youtube.com/playlist?list=PLrOv9FMX8xJHqMvSGB_9G9nZZ_4IgteYf) — **C++** · Video · — · — · — · Free
 - [CHIP-8 in Common Lisp](http://stevelosh.com/blog/2016/12/chip8-cpu/) — **Common Lisp** · Article · — · — · — · Free
 - [GameBoy Emulation in JavaScript](http://imrannazar.com/GameBoy-Emulation-in-JavaScript) — **JavaScript** · Article · — · — · — · Free
@@ -650,7 +650,7 @@ No entries yet. Submit one!
 - [Build your own 8-Ball Pool game from scratch](https://www.youtube.com/watch?v=aXwCrtAo4Wc) — **JavaScript** · Video · — · — · — · Free
 - [How to Make Your First Roguelike](https://gamedevelopment.tutsplus.com/tutorials/how-to-make-your-first-roguelike--gamedev-13677) — **JavaScript** · Article · — · — · — · Free
 - [Think like a programmer: How to build Snake using only JavaScript, HTML &amp; CSS](https://www.freecodecamp.org/news/think-like-a-programmer-how-to-build-snake-using-only-javascript-html-and-css-7b1479c3339e/) — **JavaScript** · Article · — · — · — · Free
-- [BYTEPATH](https://github.com/SSYGEN/blog/issues/30) — **Lua** · Repo · — · — · — · Free
+- [BYTEPATH](https://web.archive.org/web/2020/https://github.com/SSYGEN/blog/issues/30) — **Lua** · Repo · — · — · — · Free
 - [Developing Games With PyGame](https://pythonprogramming.net/pygame-python-3-part-1-intro/) — **Python** · Article · — · — · — · Free
 - [Making Games with Python &amp; Pygame](https://inventwithpython.com/makinggames.pdf) — **Python** · Book · — · — · — · Free
 - [Roguelike Tutorial Revised](http://rogueliketutorials.com/) — **Python** · Course · — · — · — · Free
@@ -670,8 +670,8 @@ No entries yet. Submit one!
 - [How to Create a Custom Physics Engine](https://gamedevelopment.tutsplus.com/series/how-to-create-a-custom-physics-engine--gamedev-12715) — **C++** · Article · — · — · — · Free
 - [3D Physics Engine Tutorial](https://www.youtube.com/playlist?list=PLEETnX-uPtBXm1KEr_2zQ6K_0hoGH6JJ0) — **C++** · Video · — · — · — · Free
 - [Let's Make a Physics Engine](https://www.youtube.com/playlist?list=PLSlpr6o9vURwq3oxVZSimY8iC-cdd3kIs) — **C#** · Video · — · — · — · Free
-- [How Physics Engines Work](http://buildnewgames.com/gamephysics/) — **JavaScript** · Article · — · — · — · Free
-- [Broad Phase Collision Detection Using Spatial Partitioning](http://buildnewgames.com/broad-phase-collision-detection/) — **JavaScript** · Article · — · — · — · Free
+- [How Physics Engines Work](https://web.archive.org/web/2020/http://buildnewgames.com/gamephysics/) — **JavaScript** · Article · — · — · — · Free
+- [Broad Phase Collision Detection Using Spatial Partitioning](https://web.archive.org/web/2020/http://buildnewgames.com/broad-phase-collision-detection/) — **JavaScript** · Article · — · — · — · Free
 - [Build a simple 2D physics engine for JavaScript games](https://developer.ibm.com/tutorials/wa-build2dphysicsengine/) — **JavaScript** · Article · — · — · — · Free
 
 #### Build your own `Voxel Engine`
@@ -683,7 +683,6 @@ No entries yet. Submit one!
 - [How To: Augmented Reality App Tutorial for Beginners with Vuforia and Unity 3D](https://www.youtube.com/watch?v=uXNjNcqW4kY) — **C#** · Video · — · — · — · Free
 - [How To Unity ARCore](https://www.youtube.com/playlist?list=PLKIKuXdn4ZMjuUAtdQfK1vwTZPQn_rgSv) — **C#** · Video · — · — · — · Free
 - [AR Portal Tutorial with Unity](https://www.youtube.com/playlist?list=PLPCqNOwwN794Gz5fzUSi1p4OqLU0HTmvn) — **C#** · Video · — · — · — · Free
-- [How to create a Dragon in Augmented Reality in Unity ARCore](https://www.youtube.com/watch?v=qTSDPkPyPqs) — **C#** · Video · — · — · — · Free
 - [How to Augmented Reality AR Tutorial: ARKit Portal to the Upside Down](https://www.youtube.com/watch?v=Z5AmqMuNi08) — **C#** · Video · — · — · — · Free
 - [Augmented Reality with Python and OpenCV](https://bitesofcode.wordpress.com/2017/09/12/augmented-reality-with-python-and-opencv-part-1/) — **Python** · Article · — · — · — · Free
 - [Build your own VR headset for $200](https://github.com/relativty/Relativty) — **C++** · Repo · — · — · — · Free
@@ -700,7 +699,7 @@ No entries yet. Submit one!
 - [From NAND to Tetris: Building a Modern Computer From First Principles](http://nand2tetris.org/) — **Any** · Course · — · — · — · Free
 - [How a 64k intro is made](http://www.lofibucket.com/articles/64k_intro.html) — **C++** · Article · — · — · — · Free
 - [Loading and rendering 3D skeletal animations from scratch in C# and GLSL](https://www.seanjoflynn.com/research/skeletal-animation.html) — **C#** · Article · — · — · — · Free
-- [Implement your own call(), apply() and bind() method in JavaScript](https://blog.usejournal.com/implement-your-own-call-apply-and-bind-method-in-javascript-42cc85dba1b) — **JavaScript** · Article · — · — · — · Free
+- [Implement your own call(), apply() and bind() method in JavaScript](https://web.archive.org/web/2020/https://blog.usejournal.com/implement-your-own-call-apply-and-bind-method-in-javascript-42cc85dba1b) — **JavaScript** · Article · — · — · — · Free
 - [JavaScript Algorithms and Data Structures](https://github.com/trekhleb/javascript-algorithms) — **JavaScript** · Repo · — · — · — · Free
 - [Build a ride hailing app with React Native](https://pusher.com/tutorials/ride-hailing-react-native) — **JavaScript** · Article · — · — · — · Free
 - [Build Your Own AdBlocker in (Literally) 10 Minutes](https://levelup.gitconnected.com/building-your-own-adblocker-in-literally-10-minutes-1eec093b04cd) — **JavaScript** · Article · — · — · — · Free
@@ -712,7 +711,7 @@ No entries yet. Submit one!
 - [Build a Deep Learning Library](https://www.youtube.com/watch?v=o64FV-ez6Gw) — **Python** · Video · — · — · — · Free
 - [Write SMS-spam detector with Scikit-learn](https://medium.com/@kopilov.vlad/detect-sms-spam-in-kaggle-with-scikit-learn-5f6afa7a3ca2) — **Python** · Article · — · — · — · Free
 - [Stock Market Predictions with LSTM in Python](https://www.datacamp.com/community/tutorials/lstm-python-stock-market) — **Python** · Article · — · — · — · Free (account)
-- [Learn ML Algorithms by coding: Decision Trees](https://lethalbrains.com/learn-ml-algorithms-by-coding-decision-trees-439ac503c9a4) — **Python** · Article · — · — · — · Free
+- [Learn ML Algorithms by coding: Decision Trees](https://web.archive.org/web/2020/https://lethalbrains.com/learn-ml-algorithms-by-coding-decision-trees-439ac503c9a4) — **Python** · Article · — · — · — · Free
 - [A Pedometer in the Real World](http://aosabook.org/en/500L/a-pedometer-in-the-real-world.html) — **Ruby** · Book · — · — · — · Free
 - [Creating a Linux Desktop application with Ruby](https://iridakos.com/tutorials/2018/01/25/creating-a-gtk-todo-application-with-ruby) — **Ruby** · Article · — · — · — · Free
 - [WebGL + Rust: Basic Water Tutorial](https://www.chinedufn.com/3d-webgl-basic-water-tutorial/) — **Rust** · Article · — · — · — · Free
