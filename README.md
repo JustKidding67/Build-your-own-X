@@ -14,7 +14,6 @@
 
 - [✅ What qualifies](#-what-qualifies)
 - [📝 Entry format](#-entry-format)
-- [📚 Categories](#categories)
 - [🎓 Tutorials](#tutorials)
 - [🤝 Contributing](#contributing)
 - [💛 Acknowledgments](#acknowledgments)
@@ -50,26 +49,18 @@ Each tutorial is one line:
 Submissions also include the author or source (optional) and the date the link was last verified.
 
 
-## Categories
-
-- [Programming Languages & Tooling](#programming-languages--tooling) —
-   [Programming Language](#build-your-own-programming-language) · [Compiler](#build-your-own-compiler) · [Interpreter](#build-your-own-interpreter) · [Garbage Collector](#build-your-own-garbage-collector) · [Debugger](#build-your-own-debugger) · [Assembler / Linker](#build-your-own-assembler--linker) · [Parser](#build-your-own-parser) · [WebAssembly](#build-your-own-webassembly)
-- [Infrastructure](#infrastructure) —
-   [DNS Server](#build-your-own-dns-server) · [Load Balancer](#build-your-own-load-balancer) · [Reverse Proxy](#build-your-own-reverse-proxy) · [Message Queue / Broker](#build-your-own-message-queue--broker) · [Cache / Key-Value Store](#build-your-own-cache--key-value-store) · [CDN](#build-your-own-cdn) · [VPN](#build-your-own-vpn) · [Container Orchestrator](#build-your-own-container-orchestrator) · [Docker](#build-your-own-docker) · [Distributed Systems](#build-your-own-distributed-systems) · [Network Stack](#build-your-own-network-stack) · [Web Server](#build-your-own-web-server)
-- [Developer Tools](#developer-tools) —
-   [Git](#build-your-own-git) · [Package Manager](#build-your-own-package-manager) · [Build System](#build-your-own-build-system) · [CI System](#build-your-own-ci-system) · [Module Bundler](#build-your-own-module-bundler) · [Static Site Generator](#build-your-own-static-site-generator) · [Testing Framework](#build-your-own-testing-framework) · [Linter / Formatter](#build-your-own-linter--formatter) · [Language Server](#build-your-own-language-server) · [Command-Line Tool](#build-your-own-command-line-tool) · [Shell](#build-your-own-shell) · [Text Editor](#build-your-own-text-editor) · [Bot](#build-your-own-bot) · [BitTorrent Client](#build-your-own-bittorrent-client)
-- [Web](#web) —
-   [Web Framework](#build-your-own-web-framework) · [HTTP Client](#build-your-own-http-client) · [WebSocket Server](#build-your-own-websocket-server) · [ORM](#build-your-own-orm) · [Promise / Async Runtime](#build-your-own-promise--async-runtime) · [Front-end Framework / Library](#build-your-own-front-end-framework--library) · [Template Engine](#build-your-own-template-engine) · [Web Browser](#build-your-own-web-browser) · [Search Engine](#build-your-own-search-engine) · [Chat App](#build-your-own-chat-app)
-- [Data & Systems](#data--systems) —
-   [Database](#build-your-own-database) · [Data Structure](#build-your-own-data-structure) · [File System](#build-your-own-file-system) · [Compression](#build-your-own-compression) · [Cryptography](#build-your-own-cryptography) · [Serialization](#build-your-own-serialization) · [Regex Engine](#build-your-own-regex-engine) · [Memory Allocator](#build-your-own-memory-allocator) · [Operating System](#build-your-own-operating-system) · [Processor](#build-your-own-processor) · [Emulator / Virtual Machine](#build-your-own-emulator--virtual-machine) · [Terminal Emulator](#build-your-own-terminal-emulator) · [Window Manager](#build-your-own-window-manager) · [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency) · [Spreadsheet](#build-your-own-spreadsheet)
-- [AI & Machine Learning](#ai--machine-learning) —
-   [Large Language Model (LLM)](#build-your-own-large-language-model-llm) · [RAG](#build-your-own-rag) · [AI Agent](#build-your-own-ai-agent) · [Diffusion Model](#build-your-own-diffusion-model) · [Neural Network](#build-your-own-neural-network) · [Recommender System](#build-your-own-recommender-system) · [Visual Recognition System](#build-your-own-visual-recognition-system)
-- [Graphics, Games & Media](#graphics-games--media) —
-   [3D Renderer](#build-your-own-3d-renderer) · [Ray Tracer](#build-your-own-ray-tracer) · [Rasterizer](#build-your-own-rasterizer) · [Game](#build-your-own-game) · [Game Engine](#build-your-own-game-engine) · [Physics Engine](#build-your-own-physics-engine) · [Voxel Engine](#build-your-own-voxel-engine) · [Augmented Reality](#build-your-own-augmented-reality) · [Video Player / Codec](#build-your-own-video-player--codec)
-- [Other](#other) —
-   [Uncategorized](#build-your-own-uncategorized)
-
 ## Tutorials
+
+### 🗂️ Tutorial index
+
+- **[Programming Languages &amp; Tooling](#programming-languages--tooling)**: [Programming Language](#build-your-own-programming-language) · [Compiler](#build-your-own-compiler) · [Interpreter](#build-your-own-interpreter) · [Garbage Collector](#build-your-own-garbage-collector) · [Debugger](#build-your-own-debugger) · [Assembler / Linker](#build-your-own-assembler--linker) · [Parser](#build-your-own-parser) · [WebAssembly](#build-your-own-webassembly)
+- **[Infrastructure](#infrastructure)**: [DNS Server](#build-your-own-dns-server) · [Load Balancer](#build-your-own-load-balancer) · [Reverse Proxy](#build-your-own-reverse-proxy) · [Message Queue / Broker](#build-your-own-message-queue--broker) · [Cache / Key-Value Store](#build-your-own-cache--key-value-store) · [CDN](#build-your-own-cdn) · [VPN](#build-your-own-vpn) · [Container Orchestrator](#build-your-own-container-orchestrator) · [Docker](#build-your-own-docker) · [Distributed Systems](#build-your-own-distributed-systems) · [Network Stack](#build-your-own-network-stack) · [Web Server](#build-your-own-web-server)
+- **[Developer Tools](#developer-tools)**: [Git](#build-your-own-git) · [Package Manager](#build-your-own-package-manager) · [Build System](#build-your-own-build-system) · [CI System](#build-your-own-ci-system) · [Module Bundler](#build-your-own-module-bundler) · [Static Site Generator](#build-your-own-static-site-generator) · [Testing Framework](#build-your-own-testing-framework) · [Linter / Formatter](#build-your-own-linter--formatter) · [Language Server](#build-your-own-language-server) · [Command-Line Tool](#build-your-own-command-line-tool) · [Shell](#build-your-own-shell) · [Text Editor](#build-your-own-text-editor) · [Bot](#build-your-own-bot) · [BitTorrent Client](#build-your-own-bittorrent-client)
+- **[Web](#web)**: [Web Framework](#build-your-own-web-framework) · [HTTP Client](#build-your-own-http-client) · [WebSocket Server](#build-your-own-websocket-server) · [ORM](#build-your-own-orm) · [Promise / Async Runtime](#build-your-own-promise--async-runtime) · [Front-end Framework / Library](#build-your-own-front-end-framework--library) · [Template Engine](#build-your-own-template-engine) · [Web Browser](#build-your-own-web-browser) · [Search Engine](#build-your-own-search-engine) · [Chat App](#build-your-own-chat-app)
+- **[Data &amp; Systems](#data--systems)**: [Database](#build-your-own-database) · [Data Structure](#build-your-own-data-structure) · [File System](#build-your-own-file-system) · [Compression](#build-your-own-compression) · [Cryptography](#build-your-own-cryptography) · [Serialization](#build-your-own-serialization) · [Regex Engine](#build-your-own-regex-engine) · [Memory Allocator](#build-your-own-memory-allocator) · [Operating System](#build-your-own-operating-system) · [Processor](#build-your-own-processor) · [Emulator / Virtual Machine](#build-your-own-emulator--virtual-machine) · [Terminal Emulator](#build-your-own-terminal-emulator) · [Window Manager](#build-your-own-window-manager) · [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency) · [Spreadsheet](#build-your-own-spreadsheet)
+- **[AI &amp; Machine Learning](#ai--machine-learning)**: [Large Language Model (LLM)](#build-your-own-large-language-model-llm) · [RAG](#build-your-own-rag) · [AI Agent](#build-your-own-ai-agent) · [Diffusion Model](#build-your-own-diffusion-model) · [Neural Network](#build-your-own-neural-network) · [Recommender System](#build-your-own-recommender-system) · [Visual Recognition System](#build-your-own-visual-recognition-system)
+- **[Graphics, Games &amp; Media](#graphics-games--media)**: [3D Renderer](#build-your-own-3d-renderer) · [Ray Tracer](#build-your-own-ray-tracer) · [Rasterizer](#build-your-own-rasterizer) · [Game](#build-your-own-game) · [Game Engine](#build-your-own-game-engine) · [Physics Engine](#build-your-own-physics-engine) · [Voxel Engine](#build-your-own-voxel-engine) · [Augmented Reality](#build-your-own-augmented-reality) · [Video Player / Codec](#build-your-own-video-player--codec)
+- **[Other](#other)**: [Uncategorized](#build-your-own-uncategorized)
 
 ### Programming Languages &amp; Tooling
 
@@ -96,6 +87,7 @@ Submissions also include the author or source (optional) and the date the link w
 - [Make Your Own Simple Interpreted Programming Language](https://www.youtube.com/watch?v=dj9CBS3ikGA&list=PLZQftyCk7_SdoVexSmwy_tBgs7P0b97yD&index=1) — **Python** · Video · — · — · — · Free
 - [Beautiful Racket: How to make your own programming languages with Racket](https://beautifulracket.com/) — **Racket** · Article · — · — · — · Free
 - [Building a LISP from scratch with Swift](https://www.uraimo.com/2017/02/05/building-a-lisp-from-scratch-with-swift/) — **Swift** · Article · — · — · — · Free
+- [A Compiler From Scratch](https://www.destroyallsoftware.com/screencasts/catalog/a-compiler-from-scratch) — **Ruby** · Article · — · — · — · Free
 
 #### Build your own `Compiler`
 
@@ -210,6 +202,9 @@ No entries yet. Submit one!
 - [Let's Build A Web Server.](https://ruslanspivak.com/lsbaws-part1/) — **Python** · Article · — · — · — · Free
 - [Web application from scratch](https://defn.io/2018/02/25/web-app-from-scratch-01/) — **Python** · Article · — · — · — · Free
 - [Building a basic HTTP Server from scratch in Python](https://web.archive.org/web/2020/http://joaoventura.net/blog/2017/python-webserver/) — **Python** · Article · — · — · — · Free
+- [Implementing a RESTful Web API with Python & Flask](http://blog.luisrei.com/articles/flaskrest.html) — **Python** · Article · — · — · — · Free
+- [build-your-own-x-vibe-coding: BYOX-style tutorials adapted for vibe coding](https://github.com/inFaaa/build-your-own-x-vibe-coding) — **(any)** · Repo · — · — · — · Free
+- [How to Build an Android Reddit App](https://www.youtube.com/playlist?list=PLgCYzUzKIBE9HUJU-upNvl3TRVAo9W47y) — **Java** · Video · — · — · — · Free
 
 ### Developer Tools
 
@@ -384,6 +379,7 @@ No entries yet. Submit one!
 - [Making text search learn from feedback](https://medium.com/filament-ai/making-text-search-learn-from-feedback-4fe210fd87b0) — **Python** · Article · — · — · — · Free
 - [Finding Important Words in Text Using TF-IDF](https://stevenloria.com/tf-idf/) — **Python** · Article · — · — · — · Free
 - [Code a Web Search Engine in PHP](https://boyter.org/2013/01/code-for-a-search-engine-in-php-part-1/) — **PHP** · Article · — · — · — · Free
+- [How we built the real demo for our fake CSS API client](https://www.algolia.com/blog/engineering/real-demo-fake-css-api-client) — **CSS** · Article · — · — · — · Free
 
 #### Build your own `Chat App`
 
@@ -410,6 +406,7 @@ No entries yet. Submit one!
 - [Build your own Redis client and server](https://tokio.rs/tokio/tutorial/setup) — **Rust** · Article · — · — · — · Free
 - [Vector Database from Scratch](https://skyzh.github.io/vector-db-from-scratch/) — **Rust** · Article · — · — · — · Free
 - [A Practical Guide to Building a Cost-Based Query Planner](https://github.com/tuannh982/query-planner-guide) — **Scala** · Repo · — · — · — · Free
+- [Why you should build your own NoSQL Database](https://medium.com/@marceloboeira/why-you-should-build-your-own-nosql-database-9bbba42039f5) — **Crystal** · Article · — · — · — · Free
 
 #### Build your own `Data Structure`
 
